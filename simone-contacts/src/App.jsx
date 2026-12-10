@@ -33,7 +33,7 @@ const contact = {
     {
       label: "LinkedIn",
       username: "Simone Penza",
-      url: "https://www.linkedin.com/in/simone-penza-604031388/",
+      url: "https://www.linkedin.com/in/simonepenza/",
       Icon: LinkedinIcon,
       iconClass: "group-hover:text-[#0A66C2] group-active:text-[#0A66C2]",
     },
